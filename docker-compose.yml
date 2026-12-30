@@ -1,0 +1,9 @@
+services:
+  web:
+    image: vkeshwam1/custom-nginx:1.0
+    build: .
+    container_name: custom-nginx
+    ports:
+      - "8085:80"
+    volumes:
+      - ./html:/var/opt/nginx
